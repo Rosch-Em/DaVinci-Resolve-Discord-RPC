@@ -49,14 +49,14 @@ In Discord, go to **User Settings -> Registered Games** (or Activity Privacy set
 ### 6. Run the script
 
 * English:
-```bash
-python resolve_rpc_en.py
-```
+  ```bash
+  python resolve_rpc_en.py
+  ```
 
 * German:
-```bash
-python resolve_rpc_de.py
-```
+  ```bash
+  python resolve_rpc_de.py
+  ```
 
 ### 7. Optional: Run silently on Windows startup
 
@@ -72,9 +72,8 @@ If you want to host your own application ID and assets:
 
 1. Create an application in the [Discord Developer Portal](https://discord.com/developers/applications) and copy its **Application ID**.
 2. Upload your own square artwork under **Rich Presence -> Art Assets** using these keys:
-* Large image: `davinci_logo`
-* Small badges: `media`, `photo`, `cut`, `edit`, `fusion`, `color`, `fairlight`, `deliver`
-
+   * Large image: `davinci_logo`
+   * Small badges: `media`, `photo`, `cut`, `edit`, `fusion`, `color`, `fairlight`, `deliver`
 3. Replace `CLIENT_ID` in your script with your own ID.
 
 ## Disclaimer, Affiliation & License
